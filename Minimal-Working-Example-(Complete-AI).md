@@ -78,10 +78,7 @@ Else -> Running
 
 ## Step 4: Hook It Up
 1. Place an AI character in the level
-2. Assign:
-   1. AIController
-   2. Brain Component (`BP_ExampleBrain`)
-3. Set a valid `TargetLocation` in the Action
+2. Assign the Brain Component (`BP_ExampleBrain`) to your AIController
 
 
 ## Step 5: Run the Game
