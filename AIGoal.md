@@ -31,6 +31,16 @@ A Goal follows this lifecycle:
 6. `OnActionFinished` is called
 7. If another Goal scores higher → `OnDeactivated`
 
+## Result Types
+### Success
+Action completed as expected.
+
+### Failed
+Action could not complete.
+
+### Running
+Action is still in progress.
+
 ## Functions
 ### `Score()`
 Returns how important this Goal is (Higher value = higher priority).
